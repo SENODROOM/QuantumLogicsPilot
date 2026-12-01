@@ -45,6 +45,10 @@ cd ../frontend && npm run start:6999
 
 ## Development
 
+## RepoMind Publishing Verification
+
+This section verifies the approved pull request publishing workflow.
+
 For convenience a root‑level script is provided to run both backend and frontend concurrently:
 
 ```bash

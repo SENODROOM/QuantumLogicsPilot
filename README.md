@@ -45,6 +45,14 @@ cd ../frontend && npm run start:6999
 
 ## Development
 
+## Pull Request Workflow
+
+1. **Configure the pull request** – Set up the base and compare branches, add reviewers, and ensure all required checks are enabled.
+2. **Review and edit the pull request title and description** – Refine the title for clarity, update the description with any additional context, and address reviewer feedback.
+3. **Publish the approved pull request** – Once approved, merge or squash the PR according to the repository’s merge strategy.
+
+## Development
+
 For convenience a root‑level script is provided to run both backend and frontend concurrently:
 
 ```bash
